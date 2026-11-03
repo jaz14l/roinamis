@@ -101,9 +101,6 @@ const Signup = () => {
 
       <footer className="page-footer">
         <span></span>
-        <span>
-          2022 · <span className="brand-name">roinamis</span>
-        </span>
         <div className="social-links" aria-label="roinamis social links">
           <a
             className="social-link"
