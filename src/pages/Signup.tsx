@@ -100,7 +100,6 @@ const Signup = () => {
       </section>
 
       <footer className="page-footer">
-        <span></span>
         <div className="social-links" aria-label="roinamis social links">
           <a
             className="social-link"
