@@ -25,66 +25,42 @@ const Email = () => (
     <Preview>welcome to roinamis.</Preview>
     <Body style={main}>
       <Container style={container}>
-        <Text style={metaRow}>
-          <span style={metaLeft}>roinamis</span>
-          <span style={metaRight}>wear the story</span>
-        </Text>
-
-        <Section style={ruleTop} />
-
         <Img
           src={LOGO_URL}
           alt="roinamis wave logo"
-          width={560}
+          width={440}
           style={logoImg}
         />
+        <Text style={wordmark}>roinamis</Text>
 
         <Heading style={h1}>you're in.</Heading>
-
-        <Text style={lead}>welcome to roinamis.</Text>
-
-        <Text style={quote}>“i am more than they see.”</Text>
-
-        <Text style={text}>
-          you might know that feeling. being known for one thing when there's a
-          lot more to you. that's what started roinamis, and it's what we keep
-          coming back to as we make each piece.
-        </Text>
 
         <Text style={text}>
           thanks for signing up. we'll share what's taking shape and let you
           know when the first release is ready.
         </Text>
 
-        <Text style={signoff}>roinamis</Text>
-        <Text style={signoffLast}>wear the story.</Text>
-
         <Section style={rule} />
 
+        <Text style={line}>i am more than they see.</Text>
+
         <Text style={footer}>
-          <span>roinamis</span>
-          <span style={footerSign}>wear the story</span>
-        </Text>
-
-        <Text style={noReply}>
-          Please do not reply to this email. For questions, contact us at roinamis@gmail.com.
-        </Text>
-
-        <Section style={socialRow}>
           <Link
             href="https://www.instagram.com/roinamis/?hl=en"
-            style={socialLink}
+            style={footerLink}
           >
             Instagram
           </Link>
-          <span style={socialSeparator}>·</span>
-          <Link
-            href="https://www.tiktok.com/@roinamis"
-            style={socialLink}
-          >
+          <span style={footerSep}>·</span>
+          <Link href="https://www.tiktok.com/@roinamis" style={footerLink}>
             TikTok
           </Link>
-        </Section>
+        </Text>
+
+        <Text style={contact}>
+          questions? email us at roinamis@gmail.com. please do not reply to
+          this email.
+        </Text>
       </Container>
     </Body>
   </Html>
@@ -98,145 +74,94 @@ export const template = {
 } satisfies TemplateEntry
 
 const main = {
-  backgroundColor: '#e9e7e0',
+  backgroundColor: '#ffffff',
   fontFamily: "'DM Sans', Arial, sans-serif",
-  color: '#0a0a0a',
+  color: '#141414',
   padding: '32px 0',
 }
 
 const container = {
   margin: '0 auto',
-  maxWidth: '560px',
-  padding: '40px 32px 48px',
-}
-
-const metaRow = {
-  margin: '0 0 12px',
-  fontFamily: "'DM Mono', 'Courier New', monospace",
-  fontSize: '10px',
-  letterSpacing: '0.15em',
-  textTransform: 'lowercase' as const,
-  color: 'rgba(10,10,10,0.6)',
-}
-
-const metaLeft = {
-  float: 'left' as const,
-}
-
-const metaRight = {
-  float: 'right' as const,
-}
-
-const ruleTop = {
-  borderTop: '1px solid rgba(10,10,10,0.85)',
-  margin: '26px 0 40px',
+  maxWidth: '520px',
+  backgroundColor: '#e9e7e0',
+  padding: '56px 36px 40px',
 }
 
 const logoImg = {
   display: 'block' as const,
-  margin: '0 auto 56px',
+  margin: '0 auto 14px',
   maxWidth: '100%',
   height: 'auto',
 }
 
-const lead = {
-  margin: '0 0 22px',
+const wordmark = {
+  margin: '0 0 72px',
+  textAlign: 'center' as const,
   fontFamily: "'DM Mono', 'Courier New', monospace",
   fontSize: '11px',
-  letterSpacing: '0.14em',
+  letterSpacing: '0.22em',
   textTransform: 'lowercase' as const,
-  color: 'rgba(10,10,10,0.6)',
-}
-
-const quote = {
-  margin: '0 0 24px',
-  fontSize: '16px',
-  lineHeight: '1.6',
-  fontWeight: 500 as const,
-  color: '#0a0a0a',
-}
-
-const signoff = {
-  margin: '0 0 6px',
-  fontFamily: "'DM Mono', 'Courier New', monospace",
-  fontSize: '11px',
-  letterSpacing: '0.14em',
-  textTransform: 'lowercase' as const,
-  color: 'rgba(10,10,10,0.8)',
-}
-
-const signoffLast = {
-  margin: '0',
-  fontFamily: "'DM Mono', 'Courier New', monospace",
-  fontSize: '11px',
-  letterSpacing: '0.14em',
-  textTransform: 'lowercase' as const,
-  color: 'rgba(10,10,10,0.8)',
+  color: 'rgba(20,20,20,0.6)',
 }
 
 const h1 = {
-  margin: '0 0 28px',
+  margin: '0 0 24px',
   fontFamily: "'Archivo Black', 'Arial Black', Arial, sans-serif",
-  fontSize: '44px',
+  fontSize: '40px',
   fontWeight: 400 as const,
-  lineHeight: '0.95',
-  letterSpacing: '-0.06em',
+  lineHeight: '1',
+  letterSpacing: '-0.05em',
   textTransform: 'lowercase' as const,
-  color: '#0a0a0a',
+  color: '#141414',
 }
 
 const text = {
-  margin: '0 0 18px',
-  fontSize: '15px',
+  margin: '0 0 8px',
+  fontSize: '16px',
   lineHeight: '1.7',
   letterSpacing: '-0.01em',
-  color: 'rgba(10,10,10,0.72)',
+  color: 'rgba(20,20,20,0.78)',
 }
 
 const rule = {
-  borderTop: '1px solid rgba(10,10,10,0.2)',
-  margin: '40px 0 18px',
+  borderTop: '1px solid rgba(20,20,20,0.18)',
+  margin: '44px 0 20px',
+}
+
+const line = {
+  margin: '0 0 40px',
+  fontFamily: "'DM Mono', 'Courier New', monospace",
+  fontSize: '11px',
+  letterSpacing: '0.16em',
+  textTransform: 'lowercase' as const,
+  color: 'rgba(20,20,20,0.72)',
 }
 
 const footer = {
-  margin: '0',
-  fontFamily: "'DM Mono', 'Courier New', monospace",
-  fontSize: '9px',
-  letterSpacing: '0.1em',
-  textTransform: 'lowercase' as const,
-  color: 'rgba(10,10,10,0.52)',
-}
-
-const footerSign = {
-  float: 'right' as const,
-}
-
-const noReply = {
-  margin: '24px 0 0',
-  fontFamily: "'DM Mono', 'Courier New', monospace",
-  fontSize: '9px',
-  letterSpacing: '0.05em',
-  textTransform: 'lowercase' as const,
-  color: 'rgba(10,10,10,0.42)',
-}
-
-const socialRow = {
-  margin: '28px 0 0',
-  textAlign: 'center' as const,
-}
-
-const socialLink = {
+  margin: '0 0 14px',
   fontFamily: "'DM Mono', 'Courier New', monospace",
   fontSize: '10px',
-  letterSpacing: '0.12em',
-  textTransform: 'uppercase' as const,
-  color: 'rgba(10,10,10,0.7)',
+  letterSpacing: '0.1em',
+  textTransform: 'lowercase' as const,
+  color: 'rgba(20,20,20,0.5)',
+}
+
+const footerLink = {
+  color: 'rgba(20,20,20,0.6)',
   textDecoration: 'none',
 }
 
-const socialSeparator = {
-  margin: '0 10px',
+const footerSep = {
+  margin: '0 8px',
+  color: 'rgba(20,20,20,0.35)',
+}
+
+const contact = {
+  margin: '0',
   fontFamily: "'DM Mono', 'Courier New', monospace",
-  fontSize: '10px',
-  color: 'rgba(10,10,10,0.4)',
+  fontSize: '9px',
+  letterSpacing: '0.04em',
+  lineHeight: '1.6',
+  textTransform: 'lowercase' as const,
+  color: 'rgba(20,20,20,0.42)',
 }
