@@ -21,7 +21,7 @@ export default function PreviewShop() {
           <img src={previewProducts[1].image} alt="Cream-to-espresso wave knit" className="store-product-image hidden h-full min-h-0 w-full md:block" />
         </div>
         <div className="store-hero-copy flex items-end justify-between gap-6 px-6 py-8 md:px-12">
-          <div><p className="store-label mb-4">The first collection</p><h1 className="text-5xl leading-none md:text-7xl">roinamis</h1><p className="mt-4 text-sm">wear the story.</p></div>
+          <div><p className="store-label mb-4">The first collection</p><h1 className="text-5xl leading-none md:text-7xl">roinamis</h1><p className="mt-4 text-sm">i am more than they see.</p></div>
           <Button asChild variant="ghost" className="store-hero-link h-auto rounded-none border-b p-0 pb-2 text-xs hover:bg-transparent"><a href="#collection">Explore <ArrowDownRight /></a></Button>
         </div>
       </section>

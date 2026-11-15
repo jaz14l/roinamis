@@ -14,7 +14,7 @@ export default function Philosophy() {
           <p>roinamis explores identity through authenticity and construction.</p>
           <p>The wave is a way of recognising life’s ups and downs, and finding who you are and your purpose within them. Like an ocean wave or a tsunami, it carries both movement and force. It reflects the changes that shape us, even when they aren’t visible on the surface.</p>
           <p>Familiar forms become a place to explore different sides of yourself, without reducing them to a single label.</p>
-          <p className="pt-4 font-medium">roinamis. wear the story.</p>
+          <p className="pt-4 font-medium">roinamis. i am more than they see.</p>
         </div>
       </div>
     </section>

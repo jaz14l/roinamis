@@ -57,7 +57,7 @@ const Signup = () => {
 
       <header className="page-meta" aria-label="roinamis">
         <span className="brand-name">roinamis</span>
-        <span>wear the story</span>
+        <span>i am more than they see</span>
       </header>
 
       <section className="mark-stage" aria-label="roinamis brand mark">

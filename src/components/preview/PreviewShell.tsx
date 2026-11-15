@@ -31,7 +31,7 @@ export default function PreviewShell() {
   return (
     <div className="preview-store min-h-screen">
       <header className="sticky top-0 z-30 bg-background">
-        <div className="bg-primary px-4 py-2 text-center text-primary-foreground"><p className="store-label normal-case">roinamis. wear the story.</p></div>
+        <div className="bg-primary px-4 py-2 text-center text-primary-foreground"><p className="store-label normal-case">roinamis. i am more than they see.</p></div>
         <div className="relative flex h-20 items-center justify-between border-b border-border px-5 md:h-24 md:px-12">
           <div className="flex w-20 items-center gap-1 md:w-32">
             <Button variant="ghost" size="icon" aria-label={menu ? "Close menu" : "Open menu"} title="Menu" onClick={() => setMenu(!menu)} className="md:hidden">{menu ? <X /> : <Menu />}</Button>
@@ -52,7 +52,7 @@ export default function PreviewShell() {
       <footer className="border-t border-border px-6 py-12 md:px-12 md:py-16">
         <div className="mx-auto max-w-[1440px]">
           <div className="grid gap-10 md:grid-cols-[2fr_1fr_1fr]">
-            <div><img src={wave} alt="roinamis wave logo" className="mb-6 h-auto w-20" /><p className="store-wordmark text-2xl">roinamis</p><p className="mt-3 text-sm">wear the story.</p></div>
+            <div><img src={wave} alt="roinamis wave logo" className="mb-6 h-auto w-20" /><p className="store-wordmark text-2xl">roinamis</p><p className="mt-3 text-sm">i am more than they see.</p></div>
             <div><p className="store-label mb-5 text-muted-foreground">Stay in touch</p><Button asChild variant="link" className="h-auto p-0"><Link to="/">Join the email / SMS list <ArrowUpRight /></Link></Button><a className="mt-4 block text-sm" href="mailto:roinamis@gmail.com">roinamis@gmail.com</a></div>
             <div><p className="store-label mb-5 text-muted-foreground">Follow</p><a className="flex items-center gap-2 text-sm" href="https://www.instagram.com/roinamis/" target="_blank" rel="noreferrer"><Instagram size={14} />Instagram</a><a className="mt-4 block text-sm" href="https://www.tiktok.com/@roinamis" target="_blank" rel="noreferrer">TikTok</a></div>
           </div>
