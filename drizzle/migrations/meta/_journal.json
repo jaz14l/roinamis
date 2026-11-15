@@ -15,6 +15,13 @@
       "when": 1789928038054,
       "tag": "0001_subscriber_consent_fields",
       "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1794786826365,
+      "tag": "0002_tighten_email_signups_insert",
+      "breakpoints": true
     }
   ]
 }
