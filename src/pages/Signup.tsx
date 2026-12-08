@@ -120,7 +120,6 @@ const Signup = () => {
             <Music2 size={14} strokeWidth={1.25} aria-hidden="true" />
           </a>
         </div>
-        <span>i am more than they see</span>
       </footer>
     </main>
   );

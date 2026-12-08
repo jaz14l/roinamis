@@ -28,7 +28,7 @@ const Email = () => (
         <Img
           src={LOGO_URL}
           alt="roinamis wave logo"
-          width={440}
+          width={240}
           style={logoImg}
         />
         <Text style={wordmark}>roinamis</Text>
