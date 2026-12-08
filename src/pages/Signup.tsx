@@ -74,10 +74,10 @@ const Signup = () => {
             className={`buffer-heading ${hoverHeading ? "is-active" : ""}`}
             onMouseEnter={() => setHoverHeading(true)}
             onMouseLeave={() => setHoverHeading(false)}
-            aria-label="Roinamis, a contemporary streetwear clothing brand, coming soon. Loading."
+            aria-label="Roinamis, a contemporary streetwear clothing brand. Loading."
           >
             <span className="sr-only">
-              Roinamis is a contemporary streetwear clothing brand, coming soon.
+              Roinamis is a contemporary streetwear clothing brand.
             </span>
             <span aria-hidden="true">
               loading
@@ -87,13 +87,6 @@ const Signup = () => {
               <span className="buffer-line" />
             </span>
           </h1>
-          <p className="sr-only">
-            Roinamis creates clothing rooted in Faith, Culture, and Motion, for
-            young people interested in streetwear, fashion, culture, identity,
-            and movement. The brand is preparing for launch. Join the email
-            list for updates, launch announcements, and future product
-            releases.
-          </p>
         </div>
 
         <SignUpForm />
